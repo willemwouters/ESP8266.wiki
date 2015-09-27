@@ -1,3 +1,8 @@
+	void ICACHE_FLASH_ATTR handle_udp_recv(void *arg, struct udp_pcb *pcb, struct pbuf *p,  ip_addr_t *addr, u16_t port) {
+		int length = p->len;
+		char * pusrdata = p->payload;
+		os_printf("Received udp data: %s \r\n", pusrdata);
+	}
 
 	void init_udp() {
 		struct ip_addr ipSend;
