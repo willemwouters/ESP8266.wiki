@@ -15,7 +15,7 @@
 	void init_udp() {
 		struct ip_addr ipSend;
 		lwip_init();
-		pUdpConnection = udp_new();
+		struct udp_pcb * pUdpConnection = udp_new();
 		IP4_ADDR(&ipSend, 255, 255, 255, 255);
 		pUdpConnection->multicast_ip = ipSend;
 		pUdpConnection->remote_ip = ipSend;
