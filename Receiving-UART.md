@@ -7,7 +7,7 @@ In uart.h -> ENABLE
 	uint16 len = 0;
 
         os_timer_disarm(&exampleTimer);
-        len = rx_buff_deq(uart_buf, 128 );
+	len = rx_buff_deq(uart_buf, 128 );
 	if(len > 0)
 	os_printf("WW Received %s \r\n", uart_buf);
         os_timer_arm(&exampleTimer, 100, 0);
