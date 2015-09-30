@@ -1,5 +1,4 @@
-In uart.h -> EDIT
-#define UART_BUFF_EN  1   //use uart buffer  , FOR UART0
+In uart.h -> EDIT   #define UART_BUFF_EN  1   //use uart buffer  , FOR UART0
 
     static ETSTimer exampleTimer;
 
