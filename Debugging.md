@@ -21,10 +21,6 @@ The codes are as follows:
 
 • excvaddr – Virtual address that caused the most recent fetch, load or store exception.
 
-For example, if a write to memory occurs and that memory is not RAM an exception will
-be thrown and the value here will be the address that was attempted to be written.
-
-
 The primary exception codes are:
 
 
