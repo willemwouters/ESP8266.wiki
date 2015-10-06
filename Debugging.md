@@ -18,6 +18,48 @@ epc1=0x40001f1c, epc2=0x00000000, epc3=0x00000000, excvaddr=0x00000000, depc=0x0
 
 
 
+The codes are as follows:
+• epc1 – Exception program counter
+• excvaddr – Virtual address that caused the most recent fetch, load or store exception.
+For example, if a write to memory occurs and that memory is not RAM an exception will
+be thrown and the value here will be the address that was attempted to be written.
+The primary exception codes are:
+Code Cause name
+0 IllegalInstructionCause
+1 SyscallCause
+2 InstructionFetchErrorCause
+3 LoadStoreErrorCause
+4 Level1InterruptCause
+5 AllocaCause
+6 IntegerDivideByZeroCause
+7 Reserved
+8 PrivilegedCause
+9 LoadStoreAlignmentCause
+10 Reserved
+11 Reserved
+12 InstrPIFDataErrorCause
+13 LoadStorePIFDataErrorCause
+14 InstrPIFAddrErrorCause
+15 LoadStorePIFAddrErrorCause
+16 InstTLBMissCause
+17 InstTLBMultiHitCause
+18 InstFetchPrivilegeCause
+19 Reserved
+20 InstFetchProhibitedCause
+21 Reserved
+22 Reserved
+23 Reserved
+24 LoadStoreTLBMissCause
+25 LoadStoreTLBMultiHitCause
+26 LoadStorePrivilegeCause
+27 Reserved
+28 LoadProhibitedCause
+29 StoreProhibitedCause
+30 Reserved
+31 Reserved
+Page 63
+32-39 CoprocessornDisabled
+40-63 Reserved
 
 
-xtensa-lx106-elf-objdump -x ./build/simple_uart.out -d 
+xtensa-lx106-elf-objdump -x app.out -d
