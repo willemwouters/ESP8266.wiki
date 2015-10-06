@@ -13,7 +13,17 @@ chksum 0xb4
 csum 0xb4                                                                       
 Fatal exception 28(LoadProhibitedCause):                                     
 epc1=0x40001f1c, epc2=0x00000000, epc3=0x00000000, excvaddr=0x00000000, depc=0x0
+
+
+Trap 28: pc=0x00000000 va=0x00000000
+--- BEGIN CORE DUMP ---
+{"arch": "ESP8266","REGS": {"addr": 0x3ffe9c50, "data": ""}}
+---- END CORE DUMP ----
+
+
       
+
+
 
 The codes are as follows:
 
