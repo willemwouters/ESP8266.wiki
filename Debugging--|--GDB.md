@@ -71,6 +71,8 @@ Good luck ;)
 
 # OR ADD GDB SUPPORT:
 There is an example project for gdb added. And shell scripts for tcp_serial_redirect.py and gdb	
+https://github.com/willemwouters/ESP8266/blob/master/projects/apps/gdb_example/src/GDBStub.c
+
 	
 	1.
 	ADD GDBStub.c and GDBStub.h to your project
