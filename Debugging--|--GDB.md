@@ -70,7 +70,7 @@ Good luck ;)
 
 
 # OR ADD GDB SUPPORT:
-	
+There is an example project for gdb added. And shell scripts for tcp_serial_redirect.py and gdb	
 	
 	1.
 	ADD GDBStub.c and GDBStub.h to your project
