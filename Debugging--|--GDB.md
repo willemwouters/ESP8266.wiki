@@ -74,7 +74,8 @@ Good luck ;)
 	
 	1.
 	ADD GDBStub.c and GDBStub.h to your project
-	
+	Downloaded, and changed a bit from: https://github.com/esp8266/Arduino/tree/esp8266/hardware/esp8266com/esp8266/libraries/GDBStub
+
 	2. 
 	Call gdb_init() from user_init()
 	
