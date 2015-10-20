@@ -10,6 +10,7 @@
 		int length = p->len;
 		char * pusrdata = p->payload;
 		os_printf("Received udp data: %s \r\n", pusrdata);
+		pbuf_free(p);
 	}
 
 	void init_udp() {
