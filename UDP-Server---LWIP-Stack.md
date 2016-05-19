@@ -1,3 +1,4 @@
+```c
 	#include "lwipopts.h"
 	#include "lwip/sockets.h"
 	#include "lwip/ip_addr.h"
@@ -27,3 +28,4 @@
 		err = udp_bind(pUdpConnection, IP_ADDR_ANY, 8080);
 		udp_recv(pUdpConnection, handle_udp_recv, pUdpConnection);
 	}
+```
