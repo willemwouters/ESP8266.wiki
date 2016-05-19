@@ -1,3 +1,4 @@
+```c
 	#include "gpio.h"
 
 	static ETSTimer capTimer;
@@ -45,3 +46,4 @@
 		os_timer_arm(&capTimer, 100, 0);
 	}
 	
+```
