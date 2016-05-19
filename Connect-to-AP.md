@@ -1,4 +1,4 @@
-
+```c
 	void ICACHE_FLASH_ATTR wifi_event_cb(System_Event_t *evt) {
 		if(evt->event == EVENT_STAMODE_GOT_IP) {
 			
@@ -21,3 +21,4 @@
 		wifi_station_set_config(&apconf);
 		wifi_set_event_handler_cb(wifi_event_cb);
 	}
+```
